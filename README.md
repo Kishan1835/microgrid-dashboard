@@ -37,7 +37,7 @@ The application follows a modular, component-based architecture typical for Next
     - **UI Library**: Shadcn/ui components (`components/ui/*`) for consistent styling and accessibility.
     - **Clerk Integration**: `<ClerkProvider>` wraps the entire application (`app/layout.tsx`), enabling authentication. `middleware.ts` protects routes.
 
-2.  **Authentication Layer (Clerk)**:
+2.  **Authentication Laye (Clerk)**:
 
     - Handles user registration, login, session management, and role-based access control.
     - Integrates seamlessly with Next.js, providing hooks (`useUser`, `useAuth`) and components (`SignIn`, `UserButton`).
